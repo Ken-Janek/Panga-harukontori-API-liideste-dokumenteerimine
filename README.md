@@ -1,4 +1,5 @@
 # MIN001 Branch Bank API
+[INTEGRATIONS.md](./INTEGRATIONS.md)
 
 Microservices branch bank — registered with Central Bank as **MIN001**.  
 Interoperates with other branch banks via the shared Central Bank system.
